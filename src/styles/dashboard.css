@@ -1,0 +1,69 @@
+#dashboard-welcome-board {
+    background-color: #0B2D72;
+    color: white;
+    padding: 30px;
+    border-radius: 40px;
+    min-height: 220px;
+    display: grid;
+    gap: 10px;
+}
+
+.dashboard-titles {
+    margin-bottom: -35px;
+}
+
+#dashboard-todos,
+#dashboard-projects {
+    display: flex;
+    min-height: 350px;
+    overflow-x: auto;
+    gap: 30px;
+
+    mask-image: linear-gradient(
+        to right,
+        black 40px,
+        black calc(100% - 80px),
+        transparent 100%
+    );
+
+    scrollbar-width: none;
+}
+
+#dashboard-todos::-webkit-scrollbar,
+#dashboard-projects::-webkit-scrollbar {
+    display: none;
+}
+
+#dashboard-todos .todo {
+    background-color: white;
+    border-radius: 25px;
+    padding: 40px;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+#dash-todo-color-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    gap: 20px;
+}
+
+#dash-todo-color {
+    width: 20px;
+    height: 20px;
+}
+
+#dashboard-projects .project {
+    background-color: white;
+    border-radius: 40px;
+    min-width: 250px;
+    height: 200px;
+    display: flex;
+}
+
+#dashboard-project-color {
+    height: 30px;
+    align-self: flex-end;
+}

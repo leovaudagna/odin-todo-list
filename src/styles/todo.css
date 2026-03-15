@@ -1,0 +1,70 @@
+#todo-view {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.todo {
+    padding: 30px;
+    max-width: 500px;
+    display: flex;
+
+    border-radius: 40px;
+    background-color: aliceblue;
+    gap: 40px;
+}
+
+.todo-title-view-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    padding: 0 20px;
+}
+
+.todo-info {
+    padding-left: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.todo-info h2 {
+    padding-bottom: 15px;
+}
+
+.todo span img {
+    width: 20px;
+    margin-right: 15px;
+}
+
+.todo-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.todo-buttons button {
+    border-radius: 20px;
+    border: none;
+    width: 50px;
+    padding: 10px;
+    background-color: #c1cdfd;
+}
+
+.todo-buttons img {
+    width: 25px;
+}
+
+#add-todo-button {
+    border-radius: 20px;
+    border: none;
+    padding: 20px;
+    color: azure;
+    font-size: 1rem;
+    background-color: #0B2D72;    
+}
+
+#add-todo-button:hover {
+    background-color: #445c8b;  
+}

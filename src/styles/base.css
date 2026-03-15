@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'SN Pro', sans-serif;
+}
+
+body {
+    font-family: 'SN Pro', -apple-system, Segoe UI, Roboto, sans-serif;
+    height: 100vh;
+    display: flex;
+    overflow-y: auto;
+    background-color: #f5f6f8;
+}
+
+li {
+    list-style: none;
+}

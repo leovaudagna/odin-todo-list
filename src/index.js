@@ -1,1 +1,3 @@
-console.log("HOLA");
+import { initialLayout } from "./modules/render";
+
+initialLayout();

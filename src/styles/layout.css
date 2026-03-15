@@ -1,0 +1,10 @@
+#main {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    position: relative;
+    overflow: auto;
+    background-color: #c1cdfd;
+}

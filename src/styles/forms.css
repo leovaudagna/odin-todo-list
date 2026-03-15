@@ -1,0 +1,132 @@
+/* TODO */
+
+#add-todo-form {
+    width: 100%;
+    max-width: 620px;
+    margin: 60px auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+#add-todo-form label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #444;
+    margin-top: 5px;
+}
+
+#add-todo-form input[type="text"],
+#add-todo-form input[type="date"],
+#add-todo-form input:not([type]) {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #dcdfe4;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+#add-todo-form input:focus {
+    border-color: #0B2D72;
+    box-shadow: 0 0 0 3px rgba(11, 45, 114, 0.15);
+}
+
+#input-todo-priority {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#input-todo-priority > label {
+    margin: 0;
+    line-height: 1;
+}
+
+#todo-form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+#todo-form-buttons button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#todo-form-buttons button:first-child {
+    background-color: #0B2D72;
+    color: white;
+}
+
+#todo-form-buttons button:last-child {
+    background-color: #e4e7ec;
+    color: #333;
+}
+
+/* PROJECT */
+#add-project-form {
+    width: 100%;
+    max-width: 620px;
+    margin: 60px auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+#project-form-buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+#project-form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+#project-form-buttons button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#project-form-buttons button:first-child {
+    background-color: #0B2D72;
+    color: white;
+}
+
+#project-form-buttons button:last-child {
+    background-color: #e4e7ec;
+    color: #333;
+}
+
+#input-color-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#input-project-color {
+    border: none;
+}
